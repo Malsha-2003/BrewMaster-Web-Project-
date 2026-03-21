@@ -5,8 +5,8 @@
 
 :root {
   --cream: #f5f0e8;
-  --espresso: #1a0e05;
-  --roast: #3b1f0a;
+  --espresso: #c0763e;
+  --roast: #81400f;
   --caramel: #c07830;
   --gold: #d4a85a;
   --foam: #fdf8f0;
@@ -91,9 +91,9 @@ a { text-decoration: none; color: inherit; }
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(10,5,0,0.72) 0%,
-    rgba(26,14,5,0.55) 50%,
-    rgba(10,5,0,0.35) 100%
+    rgba(225, 172, 118, 0.72) 0%,
+    rgba(115, 92, 75, 0.55) 50%,
+    rgba(94, 77, 60, 0.35) 100%
   );
   z-index: 1;
 }
@@ -252,7 +252,7 @@ a { text-decoration: none; color: inherit; }
 .badge-cat.hot    { background: rgba(192,120,48,0.92); color: #fff; }
 .badge-cat.cold   { background: rgba(42,74,107,0.92);  color: #fff; }
 .badge-cat.sweet  { background: rgba(139,69,98,0.92);  color: #fff; }
-.badge-cat.strong { background: rgba(26,14,5,0.92);    color: var(--gold); }
+.badge-cat.strong { background: rgba(234, 227, 222, 0.92);    color: var(--gold); }
 
 .card-body-custom { padding: 1.5rem; }
 .card-body-custom h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
@@ -378,7 +378,7 @@ a { text-decoration: none; color: inherit; }
 .filter-btn {
   padding: 0.55rem 1.4rem;
   border-radius: 30px;
-  border: 2px solid rgba(192,120,48,0.3);
+  border: 2px solid rgba(213, 201, 69, 0.3);
   background: transparent;
   color: var(--muted);
   font-size: 0.85rem;
